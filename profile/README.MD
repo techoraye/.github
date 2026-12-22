@@ -18,7 +18,7 @@ OPNsense and WireGuard, a bastion for every SSH session, network-wide DNS filter
 
 Also: [Proxmox-CLI](https://github.com/techoraye/Proxmox-CLI) · [BtrfsGuard](https://github.com/techoraye/BtrfsGuard) ·
 [metetch](https://github.com/techoraye/metetch) · Gentoo overlays for [Discord](https://github.com/techoraye/discord-bin-overlay)
-and [Cursor](https://github.com/techoraye/cursor-bin-overlay) · Android device trees for Motorola and Pixel phones.
+and [Cursor](https://github.com/techoraye/cursor-bin-overlay) · Android device trees for a Motorola phone.
 
 On Discord, I run the Raye Linux and Raye Team servers and I'm a manager of the Jxsph community.
 
